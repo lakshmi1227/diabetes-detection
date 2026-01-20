@@ -1,0 +1,31 @@
+{
+  "sample_patients": [
+    {
+      "id": "PATIENT_001",
+      "name": "John Doe",
+      "age": 52,
+      "blood_sugar": 210,
+      "bp_systolic": 145,
+      "bp_diastolic": 92,
+      "bmi": 31.5
+    },
+    {
+      "id": "PATIENT_002",
+      "name": "Jane Smith",
+      "age": 35,
+      "blood_sugar": 95,
+      "bp_systolic": 118,
+      "bp_diastolic": 78,
+      "bmi": 22.0
+    },
+    {
+      "id": "PATIENT_003",
+      "name": "Robert Johnson",
+      "age": 45,
+      "blood_sugar": 160,
+      "bp_systolic": 138,
+      "bp_diastolic": 88,
+      "bmi": 28.5
+    }
+  ]
+}
